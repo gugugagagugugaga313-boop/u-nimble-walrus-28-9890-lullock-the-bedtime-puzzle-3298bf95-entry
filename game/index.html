@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="lullock-app">
+  <header class="lullock-header">
+    <h1>Lullock</h1>
+    <p class="lullock-subtitle">a bedtime puzzle that dims you to sleep</p>
+  </header>
+
+  <section class="lullock-stage">
+    <canvas id="lullock-canvas" width="960" height="600" aria-label="Two rings of lantern stars around a soft moon"></canvas>
+    <div id="lullock-breath" class="lullock-breath" hidden>
+      <div id="lullock-breath-circle" class="lullock-breath-circle"></div>
+      <p id="lullock-breath-words" class="lullock-breath-words">Breathe in&hellip;</p>
+      <p id="lullock-breath-count" class="lullock-breath-count"></p>
+    </div>
+    <p id="lullock-night-line" class="lullock-night-line">The night is just beginning.</p>
+  </section>
+
+  <section class="lullock-controls">
+    <p id="lullock-hint" class="lullock-hint">Click a lantern to turn it, gently, one hollow at a time. Each lantern belongs in its own hollow. There is no hurry, and no wrong move.</p>
+    <div class="lullock-buttons">
+      <button id="lullock-turn-lantern" type="button">Turn the glowing lantern</button>
+      <button id="lullock-turn-back" type="button">Turn it back</button>
+      <button id="lullock-rest-now" type="button">Rest now</button>
+      <button id="lullock-sound" type="button" aria-pressed="false">Sound: on</button>
+    </div>
+    <p class="lullock-keys">Keys: &larr; &rarr; turn the glowing lantern &middot; &uarr; &darr; choose another lantern &middot; R rest now</p>
+    <p id="lullock-progress" class="lullock-progress" aria-live="polite"></p>
+  </section>
+
+  <footer class="lullock-footer">
+    <p>One slow puzzle, one quiet night. When every lantern is home, Lullock dims, quiets, and breathes with you.</p>
+  </footer>
+</main>
+<script type="module" src="src/lullock-main.js"></script>
+</body>
+</html>
